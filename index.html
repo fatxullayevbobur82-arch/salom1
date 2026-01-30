@@ -1,0 +1,37 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black h-screen">
+
+    <div class="container max-w-[900px] w-full mx-auto">
+
+        <h1 class="text-7xl text-white text-center font-bold my-6">Todo List</h1>
+
+        <form id="form"
+            class="flex items-center justify-between max-w-[900px] mx-auto bg-blue-500 p-4 rounded shadow-lg shadow-blue-500">
+            <input id="input" class="w-[700px] bg-gray-700 text-white p-2 rounded-md" type="text"
+                placeholder="Malumot kiriting">
+            <button type="submit" class="btn w-[150px] bg-black text-white">
+                Jonatish
+            </button>
+        </form>
+
+        <ul id="list" class="flex flex-col gap-3 mt-5"></ul>
+
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>

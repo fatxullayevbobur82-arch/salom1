@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+
+    <body class="bg-white    h-screen">
+
+
+
+        <div class="container max-w-[900px] w-full mx-auto">
+
+
+
+            <div class="absolute top-4 right-6 flex gap-3">
+                <a class="flex items-center justify-center px-6 py-2 rounded-full bg-stone-300 text-black"
+                    href="./aboute.html ">
+                    kun
+                </a>
+
+                <a class="flex items-center justify-center px-6 py-2 rounded-full bg-black text-white" href="./index.html">
+                    tun
+                </a>
+            </div>
+
+
+
+
+
+
+            <h1 class="text-7xl text-black text-center font-bold my-3 mb-[30px]">Todo List</h1>
+
+            <form
+                class="flex items-center justify-between  max-w-[900px] mx-auto bg-blue-500 shadow-lg shadow-blue-500 p-4 rounded"
+                action="" id="form">
+                <input id="input" class="w-[700px] bg-gray-700 text-white border-none p-2 rounded-md" type="text"
+                    placeholder="Malumot kiriting">
+                <button type="submit"
+                    class="border-none btn w-[150px] bg-white text-black hover:text-white hover:bg-black     font-bold"
+                    id="btn">Jonatish</button>
+            </form>
+
+            <ul class="flex flex-col gap-3" id="list"></ul>
+
+
+        </div>
+
+
+
+
+
+
+        <script src="./main.js"></script>
+    </body>
+
+</html>
